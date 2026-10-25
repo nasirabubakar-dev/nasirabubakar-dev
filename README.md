@@ -1,55 +1,34 @@
 # Hi, I'm Nasir Abubakar 👋
 
-**Frontend Developer • AI Builder in Progress**
+### Web Developer | React • Node.js • Express
 
-I build modern, responsive websites and web applications while growing toward full-stack and AI development.
+I build modern, responsive websites and web applications with a focus on usability, clean design, and practical problem-solving. I enjoy learning how systems work and improving my engineering skills by building real projects.
 
-## 🚀 What I'm Building
+🌐 **Portfolio:** [nasir-world.vercel.app](https://nasir-world.vercel.app/)
 
-- 🧩 **Finora** — a modern landing-page demo and reusable web template
-- 🧠 **Synvion** — a long-term project exploring AI-powered learning
-- 🌐 **Nasir World** — my personal developer portfolio
+## 🛠️ Tech Stack
 
-## 🛠️ Current Stack
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express.js, REST APIs
+- **Tools:** Git, GitHub, Vite
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
-- React
-- TypeScript
+## 🚀 Featured Projects
 
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
+- **[NasirWorld](https://nasir-world.vercel.app/)** — My personal developer portfolio showcasing my work, skills, and services.
+- **[Finora](https://finora-landing-page.netlify.app/)** — A modern landing-page project focused on polished design and responsive layouts.
+- **[Vereli](https://vereli.netlify.app/)** — A responsive web project built to practice and demonstrate frontend development.
 
-**Tools**
-- Git
-- GitHub
+## 🎯 What I'm Focused On
 
-## 🎯 Current Focus
-
-- Building stronger backend and API skills
-- Growing into full-stack development
-- Improving software engineering fundamentals
-- Exploring AI development
-- Building projects that solve real problems
-
-## 🌍 Long-Term Vision
-
-I want to build useful technology that creates meaningful impact in Africa and eventually around the world.
-
-> Learn → Build → Improve → Impact
-
-## 📌 Featured Work
-
-- **Finora** — Modern landing-page demo
-- **Synvion** — AI/education project in development
-- **Nasir World** — Personal portfolio
+- Building reliable, user-focused web experiences
+- Strengthening my full-stack development and software engineering skills
+- Improving how I debug problems and understand the systems I build
+- Creating practical digital experiences for individuals and businesses
 
 ## 🤝 Let's Connect
 
-I'm always interested in learning, building, and exploring new ideas.
+I'm open to connecting with developers, entrepreneurs, and businesses interested in web development and useful digital experiences.
 
-**Keep building. Keep learning.**
+> **Learn → Build → Improve → Make an Impact**
+
+Thanks for visiting my profile!
