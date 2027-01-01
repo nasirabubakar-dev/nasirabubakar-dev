@@ -1,34 +1,39 @@
 # Hi, I'm Nasir Abubakar 👋
 
-### Web Developer | React • Node.js • Express
+### Founder of Synvion | AI Product Builder | Full-Stack Developer
 
-I build modern, responsive websites and web applications with a focus on usability, clean design, and practical problem-solving. I enjoy learning how systems work and improving my engineering skills by building real projects.
+I’m a developer and independent product builder interested in turning practical problems into useful digital experiences. I work across frontend and backend development while strengthening my foundations in computer science, mathematics, physics, and software engineering.
 
-🌐 **Portfolio:** [nasir-world.vercel.app](https://nasir-world.vercel.app/)
+- 🚀 **Founder of Synvion** — an AI-powered learning platform in development.
+- 🌐 **NasirWorld** — my portfolio and development brand for web applications and digital experiences.
+- 🧠 **Current focus** — full-stack engineering, AI integration, reliable software, and continuous learning.
 
-## 🛠️ Tech Stack
+## What I'm Building
+
+### Synvion
+A long-term learning platform exploring more personalized and interactive ways to learn. Its vision brings learning, practice, feedback, memory, and progress into one adaptive experience. Synvion is under active development; its product direction is public while implementation details remain private.
+
+### NasirWorld
+My professional portfolio and development brand, bringing together selected projects, web development work, and practical digital solutions.
+
+## Tech & Tools
 
 - **Frontend:** HTML, CSS, JavaScript, React
 - **Backend:** Node.js, Express.js, REST APIs
+- **Data:** MongoDB
 - **Tools:** Git, GitHub, Vite
 
-## 🚀 Featured Projects
+## Current Priorities
 
-- **[NasirWorld](https://nasir-world.vercel.app/)** — My personal developer portfolio showcasing my work, skills, and services.
-- **[Finora](https://finora-landing-page.netlify.app/)** — A modern landing-page project focused on polished design and responsive layouts.
-- **[Vereli](https://vereli.netlify.app/)** — A responsive web project built to practice and demonstrate frontend development.
+- Build reliable, maintainable full-stack applications.
+- Explore practical AI-powered product experiences.
+- Improve problem-solving, testing, and software architecture.
+- Keep developing strong computer science and STEM fundamentals.
 
-## 🎯 What I'm Focused On
+## Connect
 
-- Building reliable, user-focused web experiences
-- Strengthening my full-stack development and software engineering skills
-- Improving how I debug problems and understand the systems I build
-- Creating practical digital experiences for individuals and businesses
+- **Portfolio:** [nasir-world.vercel.app](https://nasir-world.vercel.app/)
+- **LinkedIn:** [Nasir Abubakar](https://www.linkedin.com/in/nasir-abubakar-7aa39a431/)
+- **GitHub:** [@nasirabubakar-dev](https://github.com/nasirabubakar-dev)
 
-## 🤝 Let's Connect
-
-I'm open to connecting with developers, entrepreneurs, and businesses interested in web development and useful digital experiences.
-
-> **Learn → Build → Improve → Make an Impact**
-
-Thanks for visiting my profile!
+> **2027: BUILD → SHIP → COMPETE → GROW**
